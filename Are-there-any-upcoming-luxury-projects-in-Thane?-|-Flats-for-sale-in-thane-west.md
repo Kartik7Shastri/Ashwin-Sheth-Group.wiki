@@ -1,0 +1,6 @@
+
+Yes, there are a number of new luxury projects coming up in Thane. Ashwin Sheth Group, a reputed builder in Mumbai, is developing multiple residential projects to offer luxury flats in Thane.
+
+[Sheth Avalon](https://www.ashwinshethgroup.com/projects/sheth-avalon-thane/) is one such iconic project of Ashwin Sheth Group that offers beautifully designed 2, 3, 4 & 5 bed luxury flats in Thane with the perfect combination of contemporary architecture and features to provide you with a convenient lifestyle.
+![](https://www.ashwinshethgroup.com/wp-content/uploads/2019/10/WhatsApp-Image-2020-12-11-at-10.10.15-PM-700x510.jpeg)
+Nestled in the heart of Thane city, next to Viviana Mall, this project is spread over 5.5 acres of lush landscapes and consists of eight towers of 28 and 30 floors. The project lies close to various reputed schools, colleges, hospitals, and malls, making everything within easy reach. It also provides numerous amenities to meet the needs and expectations of today’s homebuyers.
